@@ -101,6 +101,8 @@
 
 ## Lower B · 周日 12/13
 
+12/13 已完成12组。哈克0kg×10、70kg×8、75kg×8、80kg×8；坐姿腿弯举45kg×12×2；固定器械臀推30kg×12、40kg×12×2；双腿伸腿45kg×12×2；卷腹68kg×12。下方为原预设。
+
 11–12组。12/6 哈克 75kg×8 末组约剩2次且无不适，本周先巩固 70kg×8 后做 75kg×8–10；臀推 40kg×10–12×2，卷腹选做。
 
 | 动作 | 提示 | 打卡预设 |
@@ -115,4 +117,4 @@
 
 按现场实际重量和次数勾选。有氧的休息段可补入手记。
 
-[Week 26打卡](https://bianwuqiong.github.io/workout/) · [Week 25归档](https://bianwuqiong.github.io/workout/archives/week25.html)
+[Week 26归档](https://bianwuqiong.github.io/workout/archives/week26.html) · [Week 27打卡](https://bianwuqiong.github.io/workout/) · [Week 25归档](https://bianwuqiong.github.io/workout/archives/week25.html)
