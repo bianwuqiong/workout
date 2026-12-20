@@ -1,5 +1,7 @@
 # 🦍 猩球力量日志 · Week 16 手机打卡应用
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 专为健身房极简触控与力量增肌追踪打造的 Web / PWA 单页应用。
 
 ## ✨ 特性
@@ -41,3 +43,9 @@ git push -u origin main
 1. 用手机自带浏览器（如 Chrome、Safari、夸克等）打开上述 GitHub Pages 网址；
 2. 点击浏览器菜单按钮，选择 **“添加到主屏幕”**（或“添加到桌面”）；
 3. 手机桌面即可生成专属图标，点开后为**全屏无地址栏**的独立 App 体验，离线也能秒开。
+
+---
+
+## 📄 许可 / License
+
+本项目采用 **MIT + NO CLAUDE License (MITNC-1.0)**（SPDX: `LicenseRef-MITNC-1.0`），即排除 Anthropic, PBC 的 MIT 风格宽松 source-available 许可（详见 [LICENSE](./LICENSE)）。
