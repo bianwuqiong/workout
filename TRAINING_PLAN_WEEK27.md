@@ -103,6 +103,8 @@
 
 ## Lower B · 周日 12/20
 
+12/20 已完成12组。哈克深蹲0kg×10、50kg×5、75kg×8、80kg×9；坐姿伸腿45kg×12、50kg×10（实际第2项）；臀推30kg×10、45kg×11×2；坐姿腿弯举45kg×12、50kg×10（实际第4项）；Matrix卷腹68kg×12（注：误提前关表未记录卷腹）。下方为原预设。
+
 12组。保留50 kg×5过渡保护膝髋热身节奏，巩固哈克75 kg与80 kg×8（待12/13反馈无异常后按此执行）；臀推主动升至45 kg，若周四腿弯举与伸腿50 kg耐受良好，本日第二组同样延续50 kg；卷腹巩固68 kg×12。
 
 | 动作 | 提示 | 打卡预设 |
@@ -117,4 +119,4 @@
 
 按现场实际重量和次数勾选。有氧的休息段可补入手记。
 
-[Week 27打卡](https://bianwuqiong.github.io/workout/) · [Week 26归档](https://bianwuqiong.github.io/workout/archives/week26.html)
+[Week 28打卡](https://bianwuqiong.github.io/workout/) · [Week 27归档](https://bianwuqiong.github.io/workout/archives/week27.html) · [Week 26归档](https://bianwuqiong.github.io/workout/archives/week26.html)

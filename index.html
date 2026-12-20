@@ -6,7 +6,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="theme-color" content="#090d13">
-  <title>猩球力量日志 · Week 27</title>
+  <title>猩球力量日志 · Week 28</title>
   <link rel="manifest" href="manifest.json">
   <style>
     :root {
@@ -218,8 +218,8 @@
     /* Sets Table Header */
     .set-table-head {
       display: grid;
-      grid-template-columns: 36px 1fr 1fr 38px;
-      gap: 6px;
+      grid-template-columns: 48px 1fr 1fr 38px;
+      gap: 5px;
       font-size: 0.72rem;
       color: var(--text-sub);
       padding: 2px 0 6px;
@@ -229,8 +229,8 @@
     /* Sets Row */
     .set-row {
       display: grid;
-      grid-template-columns: 36px 1fr 1fr 38px;
-      gap: 6px;
+      grid-template-columns: 48px 1fr 1fr 38px;
+      gap: 5px;
       align-items: center;
       padding: 6px 0;
       border-bottom: 1px solid rgba(35, 42, 53, 0.6);
@@ -241,7 +241,7 @@
     }
 
     .set-label {
-      font-size: 0.75rem;
+      font-size: 0.72rem;
       color: var(--text-sub);
       font-weight: 600;
       text-align: center;
@@ -512,14 +512,14 @@
   <!-- Header -->
   <header>
     <div class="header-title">
-      🦍 <span>猩球力量日志</span> · Week 27
+      🦍 <span>猩球力量日志</span> · Week 28
     </div>
     <button class="timer-badge-btn" id="timerBadge" onclick="openTimerModal()">
       ⏱️ <span id="badgeTimerText">组歇</span>
     </button>
   </header>
 
-  <div style="padding:8px 14px;font-size:.8rem;color:#aab4c0;display:flex;gap:8px;flex-wrap:wrap"><span>12/14–12/20 · 均衡稳步渐进</span><a href="archives/week26.html" style="color:#58a6ff">查看 Week 26 记录</a></div>
+  <div style="padding:8px 14px;font-size:.8rem;color:#aab4c0;display:flex;gap:8px;flex-wrap:wrap"><span>12/21–12/27 · 巩固新档与精准进阶</span><a href="archives/week27.html" style="color:#58a6ff">查看 Week 27 记录</a></div>
 
   <!-- Day Navigation -->
   <div class="day-nav" id="dayNav"></div>
@@ -568,67 +568,67 @@
   <div class="toast" id="toast">已成功复制今日训练文本！</div>
 
   <script>
-    // --- Data Definition for Week 27 ---
-    const CURRENT_WEEK_NUM = 27;
-    const WEEK27_PLAN = {
+    // --- Data Definition for Week 28 ---
+    const CURRENT_WEEK_NUM = 28;
+    const WEEK28_PLAN = {
       "1": {
         "title": "Day 1",
-        "name": "有氧 · 周一 12/14",
+        "name": "有氧 · 周一 12/21",
         "sessionId": "cardio_mon",
-        "cue": "12/14 已完成椭圆机有氧。手表记录40分09秒，平均/最高心率132/161次/分（燃脂区间31分钟）。下方为原25分钟预设。",
+        "cue": "本周定位巩固新档与精准进阶。周日完成80 kg哈克与45 kg臀推后，若走路与上下楼膝腿轻松正常，做35分钟轻松低冲击有氧；若大腿微沉可缩至25–30分钟或选固定/卧式自行车。",
         "typeLabel": "有氧",
         "exercises": [
           {
             "name": "轻松有氧（器械任选）",
-            "tag": "轻松有氧 · 25分钟",
-            "cue": "固定自行车（含卧式）、椭圆机或跑步机平地走任选。保持呼吸顺畅、可轻松完整说话；若昨日80 kg哈克后腿酸明显可缩至20分钟。按实际活动分钟记录，休息段另记。",
+            "tag": "轻松有氧 · 35分钟",
+            "cue": "固定自行车（含卧式）、椭圆机或跑步机平地快走任选。保持呼吸顺畅、可轻松完整说话（心率参考130–145次/分）；腿微沉缩至25–30分钟。按实际活动分钟记录，休息段另记。",
             "unit": "分",
             "repsUnit": "分钟",
             "repsStepDelta": 5,
             "restSeconds": 0,
             "sets": [
-              { "label": "有氧", "weight": 0, "reps": 25, "done": false, "restSeconds": 0 }
+              { "label": "有氧", "weight": 0, "reps": 35, "done": false, "restSeconds": 0 }
             ]
           }
         ]
       },
       "2": {
         "title": "Day 2",
-        "name": "Upper A · 周二 12/15",
+        "name": "Upper A · 周二 12/22",
         "sessionId": "upper_a",
-        "cue": "12/15 已完成13组。下拉35kg×12、45kg×12、60kg×10×2（刷新基准）；侧平举每只7.5kg×14×2；上斜每只12.5kg×8、15kg×5、17.5kg×10、20kg×8；绳索三头下压20kg×12、25kg×12；卷腹72.5kg×12。下方为原预设。",
+        "cue": "13组。下拉与上斜上周末组余力0次，本周巩固新档位并留出1–2次标准余力；侧平举推向15次满额，三头升至双组25 kg，卷腹巩固72.5 kg。卧推继续沿用哑铃体系。",
         "typeLabel": "训练",
         "exercises": [
           {
             "name": "高位下拉机 (宽握)",
-            "tag": "60kg巩固 · 留1–2次余力",
-            "cue": "35 kg、45 kg热身过渡后，工作组1与工作组2均做60 kg×8次，控制动作标准并留1–2次余力。若第一工作组轻松且余力≥3次，第二组可按器械最小档位小幅试重65 kg×6–8次。",
+            "tag": "60kg双组巩固留余力",
+            "cue": "35 kg×8、45 kg×6准备过渡后，工作组巩固60 kg×8–9次×2（预设9次），控制动作标准并留1–2次余力，减少准备组无效预疲劳。",
             "unit": "kg",
             "stepDelta": 5,
             "restSeconds": 150,
             "sets": [
               { "label": "热身", "weight": 35, "reps": 8, "done": false, "restSeconds": 60 },
-              { "label": "过渡", "weight": 45, "reps": 5, "done": false, "restSeconds": 90 },
-              { "label": "工作组1", "weight": 60, "reps": 8, "done": false, "restSeconds": 150 },
-              { "label": "工作组2", "weight": 60, "reps": 8, "done": false, "restSeconds": 150 }
+              { "label": "过渡", "weight": 45, "reps": 6, "done": false, "restSeconds": 90 },
+              { "label": "工作组1", "weight": 60, "reps": 9, "done": false, "restSeconds": 150 },
+              { "label": "工作组2", "weight": 60, "reps": 9, "done": false, "restSeconds": 150 }
             ]
           },
           {
             "name": "哑铃侧平举",
-            "tag": "每只7.5kg · 推进14次",
-            "cue": "每只7.5 kg×12–15×2（目标14次），控制离心且不耸肩甩腰；若代偿明显退回每只7.5 kg×12次。",
+            "tag": "每只7.5kg · 推进15次",
+            "cue": "每只7.5 kg×15×2，由14次推至15次满额；沉肩慢放不耸肩甩腰，代偿明显则维持14次。",
             "unit": "kg",
             "stepDelta": 2.5,
             "restSeconds": 90,
             "sets": [
-              { "label": "工作组1", "weight": 7.5, "reps": 14, "done": false, "restSeconds": 90 },
-              { "label": "工作组2", "weight": 7.5, "reps": 14, "done": false, "restSeconds": 90 }
+              { "label": "工作组1", "weight": 7.5, "reps": 15, "done": false, "restSeconds": 90 },
+              { "label": "工作组2", "weight": 7.5, "reps": 15, "done": false, "restSeconds": 90 }
             ]
           },
           {
             "name": "上斜哑铃卧推 (30°)",
-            "tag": "17.5kg起组 · 次组试20kg",
-            "cue": "12.5 kg×8、15 kg×5热身后，先做每只17.5 kg×10次。若动作稳定且无肩肘不适，第二工作组主动试重每只20 kg×7–8次并留1–2次余力；否则继续每只17.5 kg×10次。组歇约3分钟。",
+            "tag": "继续哑铃 · 巩固20kg×8",
+            "cue": "继续沿用哑铃体系。12.5 kg×8、15 kg×5热身后，先做每只17.5 kg×10次，再稳做每只20 kg×8次，留1–2次标准余力；组歇约3分钟。",
             "unit": "kg",
             "stepDelta": 2.5,
             "restSeconds": 180,
@@ -641,40 +641,40 @@
           },
           {
             "name": "绳索三头下压",
-            "tag": "20kg后试22.5kg",
-            "cue": "大臂贴近体侧、肘部稳定。先做20 kg×12次，控制良好时第二组试重22.5 kg×12次（若龙门架最小增幅为5 kg，可试25 kg×10次或用20 kg做14–15次），末组留1–2次余力。",
+            "tag": "升级双组25kg×10",
+            "cue": "上周次组25 kg×12剩2次余力，本周推进至双组25 kg×10–12次并留1–2次余力。大臂贴紧体侧、肘部稳定；若首组25 kg偏紧可做20×12+25×12。",
             "unit": "kg",
             "stepDelta": 2.5,
             "restSeconds": 90,
             "sets": [
-              { "label": "工作组1", "weight": 20, "reps": 12, "done": false, "restSeconds": 90 },
-              { "label": "工作组2", "weight": 22.5, "reps": 12, "done": false, "restSeconds": 90 }
+              { "label": "工作组1", "weight": 25, "reps": 10, "done": false, "restSeconds": 90 },
+              { "label": "工作组2", "weight": 25, "reps": 10, "done": false, "restSeconds": 90 }
             ]
           },
           {
             "name": "Matrix 坐姿卷腹机",
-            "tag": "可选巩固68kg",
-            "cue": "背部舒适时巩固68 kg×12次一组；若周日后腹部仍酸或腰背略紧，退回59 kg×12次。",
+            "tag": "可选巩固72.5kg",
+            "cue": "背部舒适时巩固72.5 kg×12次一组；若腰背微紧退回68 kg×12次。",
             "unit": "kg",
             "stepDelta": 4.5,
             "restSeconds": 90,
             "sets": [
-              { "label": "可选组", "weight": 68, "reps": 12, "done": false, "restSeconds": 90 }
+              { "label": "可选组", "weight": 72.5, "reps": 12, "done": false, "restSeconds": 90 }
             ]
           }
         ]
       },
       "3": {
         "title": "Day 3",
-        "name": "有氧与机动 · 周三 12/16",
+        "name": "有氧与机动 · 周三 12/23",
         "sessionId": "flex_cardio_wed",
-        "cue": "12/16 已完成椭圆机有氧。手表记录40分11秒，平均/最高心率139/158次/分（有氧耐力22分钟、燃脂17分钟）。下方为原40分钟预设。",
+        "cue": "周二上肢A已完成且状态正常时，做40分钟低冲击稳态有氧（5分钟热身、25–30分钟中等稳态主段“能完整说话、较难唱歌”、5分钟放松）。避免顶入170+无氧区间，服务次日下肢A；需补上肢A时当天择一不叠加。",
         "typeLabel": "有氧",
         "exercises": [
           {
             "name": "低冲击有氧（器械任选）",
             "tag": "稳态有氧 · 40分钟",
-            "cue": "椭圆机、固定自行车（含卧式）或跑步机平地走任选。稳态控制中等强度即可，重点服务次日下肢A加重推进；若腿累缩至25–30分钟。按实际活动分钟记录，休息段另记。",
+            "cue": "椭圆机、固定自行车（含卧式）或跑步机平地快走任选。稳态控制中等强度即可，腿累缩至25–30分钟。按实际活动分钟记录，休息段另记。",
             "unit": "分",
             "repsUnit": "分钟",
             "repsStepDelta": 5,
@@ -687,29 +687,29 @@
       },
       "4": {
         "title": "Day 4",
-        "name": "Lower A · 周四 12/17",
+        "name": "Lower A · 周四 12/24",
         "sessionId": "lower_a",
-        "cue": "12/17 已完成13组。倒蹬50kg×8、80kg×8、110kg×10、120kg×10；倒蹬机提踵60kg×15×2；哑铃RDL每只12.5kg×12×2；双腿伸腿45kg×12、50kg×10；腿弯举36kg×12、45kg×12、50kg×10（注：手表漏记倒蹬前3组）。下方为原预设。",
+        "cue": "13组。上周全线升档且余力0–1次，本周巩固倒蹬120 kg、RDL每只12.5 kg与腿弯举50 kg并收出1–2次标准余力；伸腿次组微进11次，提踵与RDL轻松时可条件试重。",
         "typeLabel": "训练",
         "exercises": [
           {
             "name": "45° 倒蹬机 (Leg Press)",
-            "tag": "110kg起组 · 试120kg",
-            "cue": "同台同设置。50 kg、80 kg热身过渡后，工作组1做110 kg×10次；膝腰舒适时工作组2小幅加重至115–120 kg（按器械配片选120 kg）做8–10次，留约2次标准余力、不追力竭。若前日有氧后腿部明显疲劳，第二组维持110 kg×10次。",
+            "tag": "巩固110/120kg留余力",
+            "cue": "同台同设置。50 kg×8、80 kg×6准备后，巩固110 kg×10与120 kg×10并力争留约2次余力；首组极稳且膝腰舒适时次组可小增至120×11–12，暂不急冲125 kg。",
             "unit": "kg",
             "stepDelta": 5,
             "restSeconds": 150,
             "sets": [
               { "label": "热身", "weight": 50, "reps": 8, "done": false, "restSeconds": 60 },
-              { "label": "过渡", "weight": 80, "reps": 5, "done": false, "restSeconds": 90 },
+              { "label": "过渡", "weight": 80, "reps": 6, "done": false, "restSeconds": 90 },
               { "label": "工作组1", "weight": 110, "reps": 10, "done": false, "restSeconds": 150 },
               { "label": "工作组2", "weight": 120, "reps": 10, "done": false, "restSeconds": 150 }
             ]
           },
           {
             "name": "倒蹬机提踵",
-            "tag": "进阶至60kg×15×2",
-            "cue": "倒蹬卸片后顺手完成。由50 kg进阶至60 kg×12–15×2（预设15次）；膝微屈绝不锁死，底端慢控轻拉伸、顶端停顿1秒，留1–2次余力。",
+            "tag": "巩固60kg · 余力足试65kg",
+            "cue": "倒蹬卸片后顺手完成。膝微屈绝不锁死，底端慢控拉伸、顶端停顿1秒；若60×15明显偏轻，次组可条件试65 kg×12–15。",
             "unit": "kg",
             "stepDelta": 5,
             "restSeconds": 90,
@@ -720,32 +720,32 @@
           },
           {
             "name": "哑铃罗马尼亚硬拉 (RDL)",
-            "tag": "每只进阶12.5kg",
-            "cue": "进阶至每只12.5 kg×10–12×2。微屈膝、髋部后推、腰背全程自然中立不弯腰，下放至小腿中上段感腘绳肌/臀部轻拉即起身；若出现任何下腰骶或尾椎不适立即停止并跳过。",
+            "tag": "每只12.5kg巩固 · 稳则试15kg",
+            "cue": "微屈膝、髋部后推、腰背中立不弯腰。巩固每只12.5 kg×12×2并留1–2次余力；全程轻松且无腰骶不适时次组可条件试每只15 kg×8–10。",
             "unit": "kg",
             "stepDelta": 2.5,
             "restSeconds": 120,
             "sets": [
-              { "label": "工作组1", "weight": 12.5, "reps": 10, "done": false, "restSeconds": 120 },
-              { "label": "工作组2", "weight": 12.5, "reps": 10, "done": false, "restSeconds": 120 }
+              { "label": "工作组1", "weight": 12.5, "reps": 12, "done": false, "restSeconds": 120 },
+              { "label": "工作组2", "weight": 12.5, "reps": 12, "done": false, "restSeconds": 120 }
             ]
           },
           {
             "name": "坐姿伸腿训练器 (双腿)",
-            "tag": "45kg后试50kg",
-            "cue": "同台同设置。先做45 kg×12次，若膝关节舒适且余力充足，第二组主动试重50 kg×10–12次并留1–2次余力；腿累时可维持45 kg×12次或减至1组。",
+            "tag": "50kg微进11次",
+            "cue": "同台同设置。先做45 kg×12次，膝盖舒适时次组推进至50 kg×10–12次（预设11次）留1–2次余力；腿累维持45×12或减至1组。",
             "unit": "kg",
             "stepDelta": 2.5,
             "restSeconds": 90,
             "sets": [
               { "label": "工作组1", "weight": 45, "reps": 12, "done": false, "restSeconds": 90 },
-              { "label": "工作组2", "weight": 50, "reps": 10, "done": false, "restSeconds": 90 }
+              { "label": "工作组2", "weight": 50, "reps": 11, "done": false, "restSeconds": 90 }
             ]
           },
           {
             "name": "坐姿腿弯举",
-            "tag": "45kg后试50kg",
-            "cue": "35 kg准备后，先做45 kg×12次，动作可控且骨盆稳定时第二组试重50 kg×10–12次，留1–2次余力；吃力时维持45 kg×12次。",
+            "tag": "巩固50kg留1–2次余力",
+            "cue": "35 kg×8准备后，做45 kg×12与50 kg×10；骨盆稳定不借力，50 kg组留1–2次标准余力（偏紧可收至9次）。",
             "unit": "kg",
             "stepDelta": 2.5,
             "restSeconds": 120,
@@ -759,91 +759,91 @@
       },
       "5": {
         "title": "Day 5",
-        "name": "恢复日 · 周五 12/18",
+        "name": "恢复日 · 周五 12/25",
         "sessionId": "recovery_fri",
-        "cue": "安排日常轻松活动，重点回顾周三有氧及周四下肢A进阶加重后的次日反应（膝关节、小腿、腘绳肌及腰骶状态），保持规律作息。",
+        "cue": "安排日常轻松活动，重点观察周三有氧及周四下肢A巩固后的次日反应（膝关节、小腿、腘绳肌及腰骶状态），保持规律作息。",
         "typeLabel": "恢复",
         "exercises": []
       },
       "6": {
         "title": "Day 6",
-        "name": "Upper B · 周六 12/19",
+        "name": "Upper B · 周六 12/26",
         "sessionId": "upper_b",
-        "cue": "12/19 已完成13组加1趟农夫行走。平卧哑铃推胸每只12.5kg×8、17.5kg×6、20kg×10、20kg×9；胸垫高位划船单边20kg×10、25kg×10×2；反向飞鸟30kg×12×2；侧平举每只7.5kg×14×2；哑铃弯举每只7.5kg×12、10kg×10；农夫行走每只20kg×60步。下方为原预设。",
+        "cue": "13组加可选农夫行走1趟。上周平卧/划船/弯举末组余力均稳在1次且无不适，本周平卧推进20×10×2（稳可条件试22.5 kg）、划船微进11次、反向飞鸟次组试35 kg、侧平举推至15次、弯举升级双组10 kg、农夫推进至70步。",
         "typeLabel": "训练",
         "exercises": [
           {
             "name": "平卧哑铃推胸",
-            "tag": "每只20kg×9×2巩固",
-            "cue": "12.5 kg×8、17.5 kg×6热身过渡后，工作组巩固每只20 kg×8–10×2（预设9次），组歇约3分钟、末组留1–2次余力。先在本重量做稳再考虑下阶段试22.5 kg。",
+            "tag": "巩固20kg×10×2 · 稳可试22.5kg",
+            "cue": "沿用哑铃。12.5 kg×8、17.5 kg×6热身后推进至每只20 kg×10×2，组歇约3分钟；若首组20×10余力≥2次且肩肘极舒适，次组可条件试每只22.5 kg×6–8留1–2次余力。",
             "unit": "kg",
             "stepDelta": 2.5,
             "restSeconds": 180,
             "sets": [
               { "label": "热身", "weight": 12.5, "reps": 8, "done": false, "restSeconds": 60 },
               { "label": "过渡", "weight": 17.5, "reps": 6, "done": false, "restSeconds": 90 },
-              { "label": "工作组1", "weight": 20, "reps": 9, "done": false, "restSeconds": 180 },
-              { "label": "工作组2", "weight": 20, "reps": 9, "done": false, "restSeconds": 180 }
+              { "label": "工作组1", "weight": 20, "reps": 10, "done": false, "restSeconds": 180 },
+              { "label": "工作组2", "weight": 20, "reps": 10, "done": false, "restSeconds": 180 }
             ]
           },
           {
             "name": "Hammer Strength 胸垫高位划船",
-            "tag": "单边25kg巩固留余力",
-            "cue": "单边20 kg×8热身后，工作组维持单边25 kg，次数控制在10–12次并留1–2次标准余力，避免再做到0余力代偿。",
+            "tag": "单边25kg微进11次",
+            "cue": "单边20 kg×8热身后，微进至单边25 kg×10–11×2（预设11次），留1–2次标准余力、不代偿。",
             "unit": "kg",
             "stepDelta": 2.5,
             "restSeconds": 120,
             "sets": [
               { "label": "热身", "weight": 20, "reps": 8, "done": false, "restSeconds": 60 },
-              { "label": "工作组1", "weight": 25, "reps": 10, "done": false, "restSeconds": 120 },
-              { "label": "工作组2", "weight": 25, "reps": 10, "done": false, "restSeconds": 120 }
+              { "label": "工作组1", "weight": 25, "reps": 11, "done": false, "restSeconds": 120 },
+              { "label": "工作组2", "weight": 25, "reps": 11, "done": false, "restSeconds": 120 }
             ]
           },
           {
             "name": "反向蝴蝶机飞鸟",
-            "tag": "推进30kg×12×2",
-            "cue": "推进至30 kg×12×2。不耸肩借力；若第一组轻松且余力充足，第二组可小幅试重35 kg×10–12次，吃力则保持25/30 kg。",
+            "tag": "30kg后次组试35kg",
+            "cue": "上周双组30 kg×12稳固，本周次组主动试重35 kg×10–12次，不耸肩借力；吃力则维持30 kg×12–14×2。",
             "unit": "kg",
             "stepDelta": 2.5,
             "restSeconds": 90,
             "sets": [
               { "label": "工作组1", "weight": 30, "reps": 12, "done": false, "restSeconds": 90 },
-              { "label": "工作组2", "weight": 30, "reps": 12, "done": false, "restSeconds": 90 }
+              { "label": "工作组2", "weight": 35, "reps": 10, "done": false, "restSeconds": 90 }
             ]
           },
           {
             "name": "哑铃侧平举",
-            "tag": "每只7.5kg · 推进14次",
-            "cue": "与周二一致，每只7.5 kg×12–15×2（预设14次），控制下落速度不借力。",
+            "tag": "每只7.5kg · 推进15次",
+            "cue": "与周二同步，每只7.5 kg×15×2，控制离心不耸肩借力。",
             "unit": "kg",
             "stepDelta": 2.5,
             "restSeconds": 90,
             "sets": [
-              { "label": "工作组1", "weight": 7.5, "reps": 14, "done": false, "restSeconds": 90 },
-              { "label": "工作组2", "weight": 7.5, "reps": 14, "done": false, "restSeconds": 90 }
+              { "label": "工作组1", "weight": 7.5, "reps": 15, "done": false, "restSeconds": 90 },
+              { "label": "工作组2", "weight": 7.5, "reps": 15, "done": false, "restSeconds": 90 }
             ]
           },
           {
             "name": "哑铃弯举",
-            "tag": "7.5kg/10kg巩固留余力",
-            "cue": "每只哑铃，大臂贴近体侧不前后甩动借力。首组每只7.5 kg×12次、次组每只10 kg×8–9次并留1–2次余力（也可双组每只10 kg×8次，留余力为准）。",
+            "tag": "双组每只10kg×9",
+            "cue": "大臂贴体侧不甩动借力，升级为双组每只10 kg×9–10次留1–2次余力；若首组10 kg偏紧可做7.5×12+10×10。",
             "unit": "kg",
             "stepDelta": 2.5,
             "restSeconds": 90,
             "sets": [
-              { "label": "工作组1", "weight": 7.5, "reps": 12, "done": false, "restSeconds": 90 },
+              { "label": "工作组1", "weight": 10, "reps": 9, "done": false, "restSeconds": 90 },
               { "label": "工作组2", "weight": 10, "reps": 9, "done": false, "restSeconds": 90 }
             ]
           },
           {
             "name": "哑铃农夫行走",
-            "tag": "推进至60步",
-            "cue": "较上周增加10步：每只20 kg走60步一趟（若握持、步态与取放轻松平稳，也可尝试每只22.5 kg×40步）。出现疼痛或握持失稳即停。",
+            "tag": "推进至70步",
+            "cue": "较上周增加10步：每只20 kg走70步一趟（握持、步态与取放极轻松时亦可试每只22.5 kg×40步）。出现疼痛或握持失稳即停。",
             "unit": "kg",
             "stepDelta": 2.5,
             "restSeconds": 150,
             "sets": [
-              { "label": "可选组", "weight": 20, "reps": 60, "done": false, "restSeconds": 150 }
+              { "label": "可选组", "weight": 20, "reps": 70, "done": false, "restSeconds": 150 }
             ],
             "repsUnit": "步",
             "repsStepDelta": 5
@@ -852,15 +852,15 @@
       },
       "7": {
         "title": "Day 7",
-        "name": "Lower B · 周日 12/20",
+        "name": "Lower B · 周日 12/27",
         "sessionId": "lower_b",
-        "cue": "12组。保留50 kg×5过渡保护膝髋热身节奏，巩固哈克75 kg与80 kg×8（待12/13反馈无异常后按此执行）；臀推主动升至45 kg，若周四腿弯举与伸腿50 kg耐受良好，本日第二组同样延续50 kg；卷腹巩固68 kg×12。",
+        "cue": "12组。保留哈克50 kg×5过渡热身并巩固80 kg×9；注意先做坐姿腿弯举再做臀推与坐姿伸腿；臀推推进45 kg×12×2，伸腿次组微进11次，卷腹巩固72.5 kg×12。",
         "typeLabel": "训练",
         "exercises": [
           {
             "name": "45° 线性哈克深蹲",
-            "tag": "保留50kg过渡 · 巩固75/80kg",
-            "cue": "0为空橇。补回50 kg×5过渡热身，避免从空橇直接跳至大重量；随后做75 kg×8与80 kg×8，深度与轨迹稳定并留约2次余力。如周日12/13反馈末组已接近力竭或膝腰微紧，第二组回落巩固75 kg×8–10。",
+            "tag": "保留50kg过渡 · 巩固80kg×9",
+            "cue": "0为空橇。继续保留50 kg×5过渡热身，随后做75 kg×8与80 kg×9–10次；若12/20反馈余力≥2次且本周热身极稳，次组可做80×10或条件试85×6–8留约2次余力。",
             "unit": "kg",
             "stepDelta": 5,
             "restSeconds": 150,
@@ -868,13 +868,13 @@
               { "label": "热身", "weight": 0, "reps": 10, "done": false, "restSeconds": 60 },
               { "label": "过渡", "weight": 50, "reps": 5, "done": false, "restSeconds": 90 },
               { "label": "工作组1", "weight": 75, "reps": 8, "done": false, "restSeconds": 150 },
-              { "label": "工作组2", "weight": 80, "reps": 8, "done": false, "restSeconds": 150 }
+              { "label": "工作组2", "weight": 80, "reps": 9, "done": false, "restSeconds": 150 }
             ]
           },
           {
             "name": "坐姿腿弯举",
-            "tag": "45kg后试50kg",
-            "cue": "若周四50 kg耐受良好，做45 kg×12次后第二组继续试50 kg×10–12次并留1–2次余力；若腿弯举疲惫则维持45 kg×12×2。",
+            "tag": "先做弯举 · 巩固50kg×10",
+            "cue": "按计划顺序放在哈克之后、臀推之前，给股四头肌留出恢复窗口。骨盆中立留1–2次余力。",
             "unit": "kg",
             "stepDelta": 2.5,
             "restSeconds": 120,
@@ -885,38 +885,38 @@
           },
           {
             "name": "固定器械臀推 (Hip Thrust)",
-            "tag": "进阶至45kg×10×2",
-            "cue": "30 kg×10准备后，工作组主动进阶至45 kg×10–12×2（若器械最小跳档为10 kg，可做40 kg×12 + 50 kg×10），顶端保持可控停顿。",
+            "tag": "45kg推进12次×2",
+            "cue": "30 kg×10准备后，稳步推至45 kg×12×2；顶端可控停顿，收住下肋骨不拱下腰。",
             "unit": "kg",
             "stepDelta": 5,
             "restSeconds": 150,
             "sets": [
               { "label": "热身", "weight": 30, "reps": 10, "done": false, "restSeconds": 60 },
-              { "label": "工作组1", "weight": 45, "reps": 10, "done": false, "restSeconds": 150 },
-              { "label": "工作组2", "weight": 45, "reps": 10, "done": false, "restSeconds": 150 }
+              { "label": "工作组1", "weight": 45, "reps": 12, "done": false, "restSeconds": 150 },
+              { "label": "工作组2", "weight": 45, "reps": 12, "done": false, "restSeconds": 150 }
             ]
           },
           {
             "name": "坐姿伸腿训练器 (双腿)",
-            "tag": "45kg后试50kg",
-            "cue": "同台同设置。先做45 kg×12次，若周四耐受良好且本日膝盖舒适，第二组延续50 kg×10–12次；前序哈克后腿部明显疲劳可维持45 kg×12或减至1组。",
+            "tag": "50kg微进11次",
+            "cue": "同台同设置。先做45 kg×12次，膝盖舒适时次组做50 kg×10–12次（预设11次）；哈克后大腿明显疲劳则维持45×12或减至1组。",
             "unit": "kg",
             "stepDelta": 2.5,
             "restSeconds": 90,
             "sets": [
               { "label": "工作组1", "weight": 45, "reps": 12, "done": false, "restSeconds": 90 },
-              { "label": "工作组2", "weight": 50, "reps": 10, "done": false, "restSeconds": 90 }
+              { "label": "工作组2", "weight": 50, "reps": 11, "done": false, "restSeconds": 90 }
             ]
           },
           {
             "name": "Matrix 坐姿卷腹机",
-            "tag": "可选巩固68kg",
-            "cue": "背部舒适时巩固68 kg×12次一组。",
+            "tag": "可选巩固72.5kg",
+            "cue": "背部舒适时巩固72.5 kg×12次一组；腰背微紧退回68 kg×12次。",
             "unit": "kg",
             "stepDelta": 4.5,
             "restSeconds": 90,
             "sets": [
-              { "label": "可选组", "weight": 68, "reps": 12, "done": false, "restSeconds": 90 }
+              { "label": "可选组", "weight": 72.5, "reps": 12, "done": false, "restSeconds": 90 }
             ]
           }
         ]
@@ -924,7 +924,7 @@
     };
 
     // --- State Management ---
-    const STORAGE_KEY = 'week27_workout_state_v1';
+    const STORAGE_KEY = 'week28_workout_state_v1';
     let currentDay = 1;
     let workoutState = {};
 
@@ -966,7 +966,7 @@
       const saved = readStoredState(STORAGE_KEY);
       workoutState = {};
       for (let day = 1; day <= 7; day++) {
-        const template = WEEK27_PLAN[day];
+        const template = WEEK28_PLAN[day];
         workoutState[day] = mergeStoredDay(template, saved?.[day]);
       }
       saveData();
@@ -986,7 +986,7 @@
         btn.onclick = () => switchDay(d);
         btn.innerHTML = `
           <span>${workoutState[d].title}</span>
-          <span class="sub">${workoutState[d].typeLabel || WEEK27_PLAN[d].typeLabel}</span>
+          <span class="sub">${workoutState[d].typeLabel || WEEK28_PLAN[d].typeLabel}</span>
         `;
         nav.appendChild(btn);
       }
@@ -1122,7 +1122,7 @@
 
     function resetDayData() {
       if (confirm(`确认重置 ${workoutState[currentDay].title} 为初始预设计划吗？`)) {
-        workoutState[currentDay] = JSON.parse(JSON.stringify(WEEK27_PLAN[currentDay]));
+        workoutState[currentDay] = JSON.parse(JSON.stringify(WEEK28_PLAN[currentDay]));
         saveData();
         renderDayContent();
         showToast("已重置今日预设计划");
