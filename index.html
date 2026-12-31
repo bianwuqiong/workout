@@ -227,17 +227,94 @@
     }
 
     /* Sets Row */
+    .set-item {
+      padding: 6px 0;
+      border-bottom: 1px solid rgba(35, 42, 53, 0.6);
+    }
+
+    .set-item:last-child {
+      border-bottom: none;
+    }
+
     .set-row {
       display: grid;
       grid-template-columns: 48px 1fr 1fr 38px;
       gap: 5px;
       align-items: center;
-      padding: 6px 0;
-      border-bottom: 1px solid rgba(35, 42, 53, 0.6);
     }
 
-    .set-row:last-child {
-      border-bottom: none;
+    /* Inline RIR Selector Bar */
+    .rir-bar {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 7px;
+      padding: 6px 8px;
+      background: rgba(10, 14, 20, 0.72);
+      border: 1px solid rgba(38, 46, 59, 0.85);
+      border-radius: 8px;
+    }
+
+    .rir-label {
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--text-sub);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .rir-label.recorded {
+      color: var(--highlight);
+    }
+
+    .rir-chips {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 5px;
+      flex: 1;
+      min-width: 0;
+    }
+
+    .rir-chip {
+      height: 28px;
+      border-radius: 6px;
+      background: var(--btn-bg);
+      border: 1px solid var(--stepper-border);
+      color: #8b949e;
+      font-size: 0.78rem;
+      font-weight: 700;
+      font-family: inherit;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.15s;
+      padding: 0;
+    }
+
+    .rir-chip:active {
+      transform: scale(0.96);
+    }
+
+    .rir-chip.selected {
+      background: rgba(46, 160, 67, 0.25);
+      border-color: var(--accent-active);
+      color: #fff;
+      box-shadow: 0 0 8px rgba(46, 160, 67, 0.28);
+    }
+
+    .rir-chip.selected.rir-zero {
+      background: rgba(227, 179, 65, 0.22);
+      border-color: var(--warn);
+      color: var(--warn);
+      box-shadow: 0 0 8px rgba(227, 179, 65, 0.22);
+    }
+
+    .rir-chip.selected.rir-high {
+      background: rgba(88, 166, 255, 0.22);
+      border-color: var(--highlight);
+      color: #fff;
+      box-shadow: 0 0 8px rgba(88, 166, 255, 0.22);
     }
 
     .set-label {
@@ -610,7 +687,7 @@
               { "label": "热身", "weight": 35, "reps": 8, "done": false, "restSeconds": 60 },
               { "label": "过渡", "weight": 45, "reps": 6, "done": false, "restSeconds": 90 },
               { "label": "工作组1", "weight": 60, "reps": 10, "done": false, "restSeconds": 150 },
-              { "label": "工作组2", "weight": 65, "reps": 8, "done": false, "restSeconds": 150 }
+              { "label": "工作组2", "weight": 65, "reps": 8, "done": false, "restSeconds": 150, "trackRir": true, "rir": null }
             ]
           },
           {
@@ -622,7 +699,7 @@
             "restSeconds": 90,
             "sets": [
               { "label": "工作组1", "weight": 7.5, "reps": 15, "done": false, "restSeconds": 90 },
-              { "label": "工作组2", "weight": 7.5, "reps": 15, "done": false, "restSeconds": 90 }
+              { "label": "工作组2", "weight": 7.5, "reps": 15, "done": false, "restSeconds": 90, "trackRir": true, "rir": null }
             ]
           },
           {
@@ -636,7 +713,7 @@
               { "label": "热身", "weight": 15, "reps": 8, "done": false, "restSeconds": 60 },
               { "label": "过渡", "weight": 17.5, "reps": 6, "done": false, "restSeconds": 90 },
               { "label": "工作组1", "weight": 20, "reps": 9, "done": false, "restSeconds": 180 },
-              { "label": "工作组2", "weight": 20, "reps": 9, "done": false, "restSeconds": 180 }
+              { "label": "工作组2", "weight": 20, "reps": 9, "done": false, "restSeconds": 180, "trackRir": true, "rir": null }
             ]
           },
           {
@@ -648,7 +725,7 @@
             "restSeconds": 90,
             "sets": [
               { "label": "工作组1", "weight": 25, "reps": 12, "done": false, "restSeconds": 90 },
-              { "label": "工作组2", "weight": 25, "reps": 13, "done": false, "restSeconds": 90 }
+              { "label": "工作组2", "weight": 25, "reps": 13, "done": false, "restSeconds": 90, "trackRir": true, "rir": null }
             ]
           },
           {
@@ -659,7 +736,7 @@
             "stepDelta": 4.5,
             "restSeconds": 90,
             "sets": [
-              { "label": "可选组", "weight": 77, "reps": 12, "done": false, "restSeconds": 90 }
+              { "label": "可选组", "weight": 77, "reps": 12, "done": false, "restSeconds": 90, "trackRir": true, "rir": null }
             ]
           }
         ]
@@ -703,7 +780,7 @@
               { "label": "热身", "weight": 50, "reps": 8, "done": false, "restSeconds": 60 },
               { "label": "过渡", "weight": 80, "reps": 6, "done": false, "restSeconds": 90 },
               { "label": "工作组1", "weight": 110, "reps": 10, "done": false, "restSeconds": 150 },
-              { "label": "工作组2", "weight": 120, "reps": 12, "done": false, "restSeconds": 150 }
+              { "label": "工作组2", "weight": 120, "reps": 12, "done": false, "restSeconds": 150, "trackRir": true, "rir": null }
             ]
           },
           {
@@ -715,7 +792,7 @@
             "restSeconds": 90,
             "sets": [
               { "label": "工作组1", "weight": 60, "reps": 15, "done": false, "restSeconds": 90 },
-              { "label": "工作组2", "weight": 65, "reps": 15, "done": false, "restSeconds": 90 }
+              { "label": "工作组2", "weight": 65, "reps": 15, "done": false, "restSeconds": 90, "trackRir": true, "rir": null }
             ]
           },
           {
@@ -727,7 +804,7 @@
             "restSeconds": 120,
             "sets": [
               { "label": "工作组1", "weight": 15, "reps": 11, "done": false, "restSeconds": 120 },
-              { "label": "工作组2", "weight": 15, "reps": 11, "done": false, "restSeconds": 120 }
+              { "label": "工作组2", "weight": 15, "reps": 11, "done": false, "restSeconds": 120, "trackRir": true, "rir": null }
             ]
           },
           {
@@ -739,7 +816,7 @@
             "restSeconds": 90,
             "sets": [
               { "label": "工作组1", "weight": 50, "reps": 11, "done": false, "restSeconds": 90 },
-              { "label": "工作组2", "weight": 50, "reps": 11, "done": false, "restSeconds": 90 }
+              { "label": "工作组2", "weight": 50, "reps": 11, "done": false, "restSeconds": 90, "trackRir": true, "rir": null }
             ]
           },
           {
@@ -752,7 +829,7 @@
             "sets": [
               { "label": "热身", "weight": 35, "reps": 8, "done": false, "restSeconds": 60 },
               { "label": "工作组1", "weight": 50, "reps": 10, "done": false, "restSeconds": 120 },
-              { "label": "工作组2", "weight": 50, "reps": 10, "done": false, "restSeconds": 120 }
+              { "label": "工作组2", "weight": 50, "reps": 10, "done": false, "restSeconds": 120, "trackRir": true, "rir": null }
             ]
           }
         ]
@@ -783,7 +860,7 @@
               { "label": "热身", "weight": 12.5, "reps": 8, "done": false, "restSeconds": 60 },
               { "label": "过渡", "weight": 17.5, "reps": 6, "done": false, "restSeconds": 90 },
               { "label": "工作组1", "weight": 20, "reps": 10, "done": false, "restSeconds": 180 },
-              { "label": "工作组2", "weight": 22.5, "reps": 9, "done": false, "restSeconds": 180 }
+              { "label": "工作组2", "weight": 22.5, "reps": 9, "done": false, "restSeconds": 180, "trackRir": true, "rir": null }
             ]
           },
           {
@@ -796,7 +873,7 @@
             "sets": [
               { "label": "热身", "weight": 20, "reps": 8, "done": false, "restSeconds": 60 },
               { "label": "工作组1", "weight": 25, "reps": 12, "done": false, "restSeconds": 120 },
-              { "label": "工作组2", "weight": 25, "reps": 12, "done": false, "restSeconds": 120 }
+              { "label": "工作组2", "weight": 25, "reps": 12, "done": false, "restSeconds": 120, "trackRir": true, "rir": null }
             ]
           },
           {
@@ -808,7 +885,7 @@
             "restSeconds": 90,
             "sets": [
               { "label": "工作组1", "weight": 30, "reps": 12, "done": false, "restSeconds": 90 },
-              { "label": "工作组2", "weight": 35, "reps": 12, "done": false, "restSeconds": 90 }
+              { "label": "工作组2", "weight": 35, "reps": 12, "done": false, "restSeconds": 90, "trackRir": true, "rir": null }
             ]
           },
           {
@@ -820,7 +897,7 @@
             "restSeconds": 90,
             "sets": [
               { "label": "工作组1", "weight": 7.5, "reps": 15, "done": false, "restSeconds": 90 },
-              { "label": "工作组2", "weight": 7.5, "reps": 15, "done": false, "restSeconds": 90 }
+              { "label": "工作组2", "weight": 7.5, "reps": 15, "done": false, "restSeconds": 90, "trackRir": true, "rir": null }
             ]
           },
           {
@@ -832,7 +909,7 @@
             "restSeconds": 90,
             "sets": [
               { "label": "工作组1", "weight": 10, "reps": 9, "done": false, "restSeconds": 90 },
-              { "label": "工作组2", "weight": 10, "reps": 9, "done": false, "restSeconds": 90 }
+              { "label": "工作组2", "weight": 10, "reps": 9, "done": false, "restSeconds": 90, "trackRir": true, "rir": null }
             ]
           },
           {
@@ -868,7 +945,7 @@
               { "label": "热身", "weight": 0, "reps": 10, "done": false, "restSeconds": 60 },
               { "label": "过渡", "weight": 50, "reps": 6, "done": false, "restSeconds": 90 },
               { "label": "工作组1", "weight": 80, "reps": 10, "done": false, "restSeconds": 150 },
-              { "label": "工作组2", "weight": 80, "reps": 11, "done": false, "restSeconds": 150 }
+              { "label": "工作组2", "weight": 80, "reps": 11, "done": false, "restSeconds": 150, "trackRir": true, "rir": null }
             ]
           },
           {
@@ -880,7 +957,7 @@
             "restSeconds": 120,
             "sets": [
               { "label": "工作组1", "weight": 45, "reps": 12, "done": false, "restSeconds": 120 },
-              { "label": "工作组2", "weight": 50, "reps": 11, "done": false, "restSeconds": 120 }
+              { "label": "工作组2", "weight": 50, "reps": 11, "done": false, "restSeconds": 120, "trackRir": true, "rir": null }
             ]
           },
           {
@@ -893,7 +970,7 @@
             "sets": [
               { "label": "热身", "weight": 30, "reps": 10, "done": false, "restSeconds": 60 },
               { "label": "工作组1", "weight": 50, "reps": 10, "done": false, "restSeconds": 150 },
-              { "label": "工作组2", "weight": 50, "reps": 10, "done": false, "restSeconds": 150 }
+              { "label": "工作组2", "weight": 50, "reps": 10, "done": false, "restSeconds": 150, "trackRir": true, "rir": null }
             ]
           },
           {
@@ -905,7 +982,7 @@
             "restSeconds": 90,
             "sets": [
               { "label": "工作组1", "weight": 45, "reps": 12, "done": false, "restSeconds": 90 },
-              { "label": "工作组2", "weight": 50, "reps": 12, "done": false, "restSeconds": 90 }
+              { "label": "工作组2", "weight": 50, "reps": 12, "done": false, "restSeconds": 90, "trackRir": true, "rir": null }
             ]
           },
           {
@@ -916,7 +993,7 @@
             "stepDelta": 4.5,
             "restSeconds": 90,
             "sets": [
-              { "label": "可选组", "weight": 77, "reps": 12, "done": false, "restSeconds": 90 }
+              { "label": "可选组", "weight": 77, "reps": 12, "done": false, "restSeconds": 90, "trackRir": true, "rir": null }
             ]
           }
         ]
@@ -925,6 +1002,7 @@
 
     // --- State Management ---
     const STORAGE_KEY = 'week29_workout_state_v1';
+    const RIR_OPTIONS = [0, 1, 2, 3, 4, '5+'];
     let currentDay = 1;
     let workoutState = {};
 
@@ -957,6 +1035,9 @@
           if (Number.isFinite(priorSet.reps) && priorSet.reps >= 0) set.reps = priorSet.reps;
           if (typeof priorSet.done === 'boolean') set.done = priorSet.done;
           if (typeof priorSet.label === 'string') set.label = priorSet.label;
+          if (priorSet.rir === null || priorSet.rir === '5+' || (Number.isInteger(priorSet.rir) && priorSet.rir >= 0 && priorSet.rir <= 20)) {
+            set.rir = priorSet.rir;
+          }
         });
       });
       return result;
@@ -1013,38 +1094,56 @@
           const rUnit = ex.repsUnit || '次';
           const isRecovery = ex.unit === '分' || ex.unit === '日';
 
-          setsHtml += `
-            <div class="set-row">
-              <span class="set-label ${isWarm ? 'warmup' : ''}">${s.label}</span>
-              
-              <!-- Weight Stepper -->
-              ${isRecovery ? `
-                <div class="stepper" style="visibility: hidden; pointer-events: none;"></div>
-              ` : `
-                <div class="stepper">
-                  <button class="step-btn" onclick="stepWeight(${exIdx}, ${sIdx}, -${delta})">−</button>
-                  <div class="step-input-wrap">
-                    <input class="step-input" type="number" step="0.5" value="${s.weight}" onchange="changeWeight(${exIdx}, ${sIdx}, this.value)">
-                    <span class="step-unit">${ex.unit}</span>
-                  </div>
-                  <button class="step-btn" onclick="stepWeight(${exIdx}, ${sIdx}, ${delta})">+</button>
-                </div>
-              `}
-
-              <!-- Reps Stepper -->
-              <div class="stepper">
-                <button class="step-btn" onclick="stepReps(${exIdx}, ${sIdx}, -${repsDelta})">−</button>
-                <div class="step-input-wrap">
-                  <input class="step-input" type="number" step="1" value="${s.reps}" onchange="changeReps(${exIdx}, ${sIdx}, this.value)">
-                  <span class="step-unit">${rUnit}</span>
-                </div>
-                <button class="step-btn" onclick="stepReps(${exIdx}, ${sIdx}, ${repsDelta})">+</button>
+          const hasRir = s.rir !== null && s.rir !== undefined && s.rir !== '';
+          const rirBarHtml = s.trackRir ? `
+            <div class="rir-bar">
+              <span class="rir-label ${hasRir ? 'recorded' : ''}">还能做</span>
+              <div class="rir-chips">
+                ${RIR_OPTIONS.map(opt => {
+                  const isSel = s.rir === opt;
+                  const toneClass = opt === 0 ? 'rir-zero' : ((opt === 3 || opt === 4 || opt === '5+') ? 'rir-high' : '');
+                  const arg = typeof opt === 'string' ? `'${opt}'` : opt;
+                  return `<button type="button" class="rir-chip ${isSel ? `selected ${toneClass}` : ''}" aria-pressed="${isSel}" onclick="selectRir(${exIdx}, ${sIdx}, ${arg})">${opt}</button>`;
+                }).join('')}
               </div>
+            </div>
+          ` : '';
 
-              <!-- Check Done -->
-              <button class="check-btn ${isDone ? 'done' : ''}" onclick="toggleSetDone(${exIdx}, ${sIdx})">
-                ${isDone ? '✓' : '○'}
-              </button>
+          setsHtml += `
+            <div class="set-item">
+              <div class="set-row">
+                <span class="set-label ${isWarm ? 'warmup' : ''}">${s.label}</span>
+                
+                <!-- Weight Stepper -->
+                ${isRecovery ? `
+                  <div class="stepper" style="visibility: hidden; pointer-events: none;"></div>
+                ` : `
+                  <div class="stepper">
+                    <button class="step-btn" onclick="stepWeight(${exIdx}, ${sIdx}, -${delta})">−</button>
+                    <div class="step-input-wrap">
+                      <input class="step-input" type="number" step="0.5" value="${s.weight}" onchange="changeWeight(${exIdx}, ${sIdx}, this.value)">
+                      <span class="step-unit">${ex.unit}</span>
+                    </div>
+                    <button class="step-btn" onclick="stepWeight(${exIdx}, ${sIdx}, ${delta})">+</button>
+                  </div>
+                `}
+
+                <!-- Reps Stepper -->
+                <div class="stepper">
+                  <button class="step-btn" onclick="stepReps(${exIdx}, ${sIdx}, -${repsDelta})">−</button>
+                  <div class="step-input-wrap">
+                    <input class="step-input" type="number" step="1" value="${s.reps}" onchange="changeReps(${exIdx}, ${sIdx}, this.value)">
+                    <span class="step-unit">${rUnit}</span>
+                  </div>
+                  <button class="step-btn" onclick="stepReps(${exIdx}, ${sIdx}, ${repsDelta})">+</button>
+                </div>
+
+                <!-- Check Done -->
+                <button class="check-btn ${isDone ? 'done' : ''}" onclick="toggleSetDone(${exIdx}, ${sIdx})">
+                  ${isDone ? '✓' : '○'}
+                </button>
+              </div>
+              ${rirBarHtml}
             </div>
           `;
         });
@@ -1101,6 +1200,18 @@
       const set = workoutState[currentDay].exercises[exIdx].sets[sIdx];
       set.reps = Math.max(0, parseInt(val, 10) || 0);
       saveData();
+    }
+
+    function selectRir(exIdx, sIdx, val) {
+      const set = workoutState[currentDay].exercises[exIdx].sets[sIdx];
+      set.rir = (set.rir === val) ? null : val;
+      saveData();
+      renderDayContent();
+    }
+
+    function formatRirSuffix(rir) {
+      if (rir === null || rir === undefined || rir === '') return '';
+      return `（还能做${rir}次）`;
     }
 
     function toggleSetDone(exIdx, sIdx) {
@@ -1271,21 +1382,22 @@
 
           targetSets.forEach(({ set: s, setIndex: idx }) => {
           const numPrefix = ["第一组", "第二组", "第三组", "第四组", "第五组", "第六组"][idx] || `第${idx+1}组`;
+          const rirSuffix = formatRirSuffix(s.rir);
           if (ex.unit === '自重' || ex.unit === '日') {
-            text += `${numPrefix} ${s.reps}次\n`;
+            text += `${numPrefix} ${s.reps}次${ex.unit === '自重' ? rirSuffix : ''}\n`;
           } else if (ex.unit === '分' || ex.repsUnit === '分钟') {
             text += `${numPrefix} ${s.reps}分钟\n`;
           } else if (ex.name.includes('农夫行走') || ex.unit === '步' || ex.repsUnit === '步') {
             text += `${numPrefix} ${s.reps}步单侧 ${s.weight}kg\n`;
           } else if (ex.unit === 'kg') {
             if (ex.name.includes('辅助引体')) {
-              text += `${numPrefix}辅助减重 ${s.weight}kg ${s.reps}次\n`;
+              text += `${numPrefix}辅助减重 ${s.weight}kg ${s.reps}次${rirSuffix}\n`;
             } else if (ex.name.includes('划船')) {
-              text += `${numPrefix}单边 ${s.weight}kg ${s.reps}次\n`;
+              text += `${numPrefix}单边 ${s.weight}kg ${s.reps}次${rirSuffix}\n`;
             } else if (ex.name.includes('哑铃') || ex.name.includes('推胸')) {
-              text += `${numPrefix}单侧 ${s.weight}kg ${s.reps}次\n`;
+              text += `${numPrefix}单侧 ${s.weight}kg ${s.reps}次${rirSuffix}\n`;
             } else {
-              text += `${numPrefix} ${s.weight}kg ${s.reps}次\n`;
+              text += `${numPrefix} ${s.weight}kg ${s.reps}次${rirSuffix}\n`;
             }
           }
         });
